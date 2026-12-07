@@ -20,379 +20,57 @@
 <meta property="og:description" content="Joline est une collaboratrice administrative numérique pour les cabinets en Belgique. Secrétaire virtuelle et gestionnaire précomptable, l'intelligence artificielle en est le moteur.">
 <meta property="og:url" content="./">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="../assets/chat-C1tOfsK8.js"></script>
-  <link rel="stylesheet" crossorigin href="../assets/styles-Bpwqi_4a.css">
+  <script type="module" crossorigin src="../assets/chat-pCJWJ4R5.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/styles-B2ncSB3d.css">
 </head>
 <body data-lang="fr" data-worker-url="https://joline-demo.jolinedemo.workers.dev">
 <a class="skip" href="#content">Aller au contenu</a>
-<header class="site-header">
+<header class="site-header site-header-min">
   <div class="wrap header-inner">
     <a class="brand" href="./">
       <svg class="mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect class="mark-bg" width="48" height="48" rx="12"></rect><path class="mark-stroke" d="M30 12.5 v14.5 c0 6.2 -4.6 10 -10.4 10" fill="none" stroke-width="3.2" stroke-linecap="round"></path></svg>
-      <span class="brand-text">
-        <span class="brand-name">Joline</span>
-        <span class="brand-tag">Secrétaire virtuelle</span>
-      </span>
+      <span class="brand-name">Joline</span>
     </a>
     <nav class="langs" aria-label="Langue">
 <a href="./" hreflang="fr" lang="fr" aria-current="page"><span aria-hidden="true">FR</span><span class="visually-hidden">Français</span></a>
 <a href="../nl/" hreflang="nl-BE" lang="nl-BE"><span aria-hidden="true">NL</span><span class="visually-hidden">Nederlands</span></a>
 <a href="../en/" hreflang="en" lang="en"><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></a>
 </nav>
-    <div class="nav-wrap">
-      <input class="nav-toggle" type="checkbox" id="nav-toggle">
-      <label class="nav-button" for="nav-toggle">Menu</label>
-      <nav class="site-nav" aria-label="Sections de la page">
-        <a href="#role">Ce qu'elle fait</a>
-<a href="#limits">Limites</a>
-<a href="#setup">Mise en service</a>
-<a href="#confidentiality">Confidentialité</a>
-<a href="#illustration">Illustration</a>
-<a href="#scenarios">Mettez-moi à l'épreuve</a>
-<a href="#faq">Questions</a>
-<a href="#contact">Invitation</a>
-      </nav>
-    </div>
   </div>
 </header>
-<p class="status-bar">Démonstration sur cette page : conversation écrite et appel vocal. Tout est simulé.</p>
 <main id="content">
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <p class="kicker">Cabinets médicaux et paramédicaux en Belgique</p>
-        <h1 id="hero-title">Vous prenez soin de vos patients. Joline prend soin de votre cabinet.</h1>
-        <p class="lead">Collaboratrice administrative numérique, dont l'IA est le moteur. Secrétaire virtuelle et gestionnaire précomptable.</p>
-        <p class="meet">Votre future secrétaire vous attend. Faites connaissance.</p>
-        <div class="actions"><button class="btn btn-primary" type="button" data-talk disabled aria-describedby="demo-note-hero"><span class="btn-label">Parler à Joline</span><span class="btn-state">Bientôt disponible</span></button><a class="btn btn-secondary" href="mailto:mineobruno@hotmail.com">Écrire</a></div>
-<p class="fine" id="demo-note-hero">La démonstration publique (écrit, messages vocaux, appel en direct) est décrite, mais elle n'est pas encore construite.</p>
-        <ul class="assurances">
-          <li>Aucun avis clinique</li>
-<li>Aucun virement</li>
-<li>Rien n'est envoyé sans règles validées</li>
-        </ul>
-        <p class="disclosure">Joline est une assistante virtuelle fonctionnant par intelligence artificielle. Elle n'est pas une personne humaine et elle n'est pas un praticien.</p>
+  <section id="demo" class="screen" aria-labelledby="demo-title" data-visitor="Visiteur" data-live-state="Démonstration" data-empty="Pas encore renseigné" data-noted="Renseigné, non vérifié" data-one="1 élément renseigné sur 10, connexions techniques non vérifiées" data-many="{n} éléments renseignés sur 10, connexions techniques non vérifiées" data-idle="Appel de 5 minutes au maximum. Vous pouvez m'interrompre." data-live="Appel en cours." data-wrap="Il reste moins d'une minute. Le compte rendu arrivera dans le fil." data-ended="L'appel est terminé." data-busy="Joline est très demandée, réessayez dans un instant." data-writing="Joline écrit…">
+    <div class="wrap screen-grid">
+      <div class="screen-main">
+      <div class="screen-intro">
+        <h1 id="demo-title">Parler à Joline</h1>
+        <p class="hook">Vous prenez soin de vos patients. Joline prend soin de votre cabinet.</p>
+        <p class="demo-warning" role="note">Démonstration. Assistante virtuelle par intelligence artificielle. Tout est fictif. Aucune donnée réelle de patient. Détresse : 112 ou 0800 32 123.</p>
+        <p class="fine" data-offline>La connexion n'est pas encore configurée. Le bouton d'appel reste indisponible.</p>
       </div>
-      <div class="hero-art">
-        <svg class="desk" viewBox="0 0 520 560" aria-hidden="true" focusable="false">
-    <rect x="36" y="48" width="360" height="460" rx="28" fill="#fbf8f3" stroke="#d9d1c3" stroke-width="2"></rect>
-    <rect x="72" y="92" width="150" height="14" rx="7" fill="#234640"></rect>
-    <rect x="72" y="124" width="250" height="8" rx="4" fill="#e4dcd0"></rect>
-    <rect x="72" y="146" width="220" height="8" rx="4" fill="#e4dcd0"></rect>
-    <rect x="72" y="168" width="190" height="8" rx="4" fill="#e4dcd0"></rect>
-    <rect x="72" y="214" width="250" height="92" rx="16" fill="#e7f0ec"></rect>
-    <rect x="92" y="236" width="120" height="8" rx="4" fill="#234640"></rect>
-    <rect x="92" y="258" width="180" height="8" rx="4" fill="#b7cfc6"></rect>
-    <rect x="72" y="332" width="116" height="116" rx="18" fill="#f6ebe4"></rect>
-    <rect x="204" y="332" width="118" height="116" rx="18" fill="#f3eee6" stroke="#e0d6c8"></rect>
-    <circle cx="392" cy="400" r="72" fill="#8d4b38"></circle>
-    <path d="M412 358 v52 c0 22 -16 36 -38 36" fill="none" stroke="#fbf8f3" stroke-width="8" stroke-linecap="round"></path>
-    <path d="M118 86 c16 -26 44 -26 58 0" fill="none" stroke="#8d4b38" stroke-width="3" stroke-linecap="round"></path>
-  </svg>
-      </div>
-    </div>
-  </section>
-
-  <section class="band" aria-labelledby="role-title">
-    <div class="wrap">
-      <p class="kicker">Le travail administratif</p>
-      <h2 id="role-title">Ce qu'elle fait</h2>
-      <p>Joline s'occupe de l'administratif qui peut l'être, avec des règles claires, et elle passe la main au praticien pour toute décision. Elle ne remplace ni le praticien, ni le comptable.</p>
-<p>Les fonctions ci-dessous sont décrites, avec des cas limites et des tests d'acceptation. Cela ne prouve pas qu'une exécution réelle a eu lieu. Chacune devient opérationnelle seulement lorsque les paramètres du cabinet sont renseignés, que les outils sont reliés, et que les essais ont réussi. La fonction précomptable est désactivée par défaut.</p>
-      <div class="cards"><article class="card">
-        <p class="index">01</p>
-        <h3>Agenda et rendez-vous</h3>
-        <p>Recherche de créneaux, proposition, puis inscription. La confirmation n'est annoncée qu'après relecture de l'événement créé. Seuls des créneaux réellement disponibles, conformes aux règles du cabinet, sont proposés.</p>
-        <p class="status">Configuration et intégration requises</p>
-      </article>
-<article class="card">
-        <p class="index">02</p>
-        <h3>Rappels à 48 h et à 24 h</h3>
-        <p>Rappel avant le rendez-vous, après une nouvelle relecture au moment de l'envoi. Un planificateur réel est nécessaire. Joline ne dit « programmé » que si ce planificateur a renvoyé un identifiant persistant. Aucune routine n'est fournie d'avance.</p>
-        <p class="status">Configuration et intégration requises</p>
-      </article>
-<article class="card">
-        <p class="index">03</p>
-        <h3>Annulations et reports</h3>
-        <p>Annulation ou report selon les règles du cabinet. Un litige, une contestation ou un cas de force majeure reste un brouillon pour le praticien. Joline ne tranche pas. La politique d'annulation tardive n'est pas inventée : le cabinet la définit.</p>
-        <p class="status">Configuration et intégration requises</p>
-      </article>
-<article class="card">
-        <p class="index">04</p>
-        <h3>Facturation</h3>
-        <p>Préparation des factures en fin de journée. Le brouillon est le régime par défaut. Une facture n'est émise que si le cabinet a explicitement autorisé l'émission. L'attestation de présence est préparée, puis signée par le praticien.</p>
-        <p class="status">Configuration et intégration requises</p>
-      </article>
-<article class="card">
-        <p class="index">05</p>
-        <h3>Impayés, en brouillon</h3>
-        <p>Suivi des factures échues et préparation des relances, uniquement en brouillon. Pour un consommateur, le premier rappel est gratuit, et un délai d'au moins 14 jours précède d'éventuels frais ou intérêts, qui restent désactivés par défaut. Un paiement n'est reconnu que par rapprochement avec une transaction. Rien n'est envoyé.</p>
-        <p class="status">Brouillons uniquement</p>
-      </article>
-<article class="card">
-        <p class="index">06</p>
-        <h3>Dossier précomptable pour le comptable</h3>
-        <p>Si le cabinet active cette fonction plus tard : pièces classées, factures numérotées, rapprochement sur des transactions réelles, rapports mensuels et annuels. Joline ne détermine ni le régime de TVA ni la déductibilité. Le cahier des charges est soumis au comptable avant la mise en service (logiciel, formats, délais, particularités fiscales).</p>
-        <p class="status">Désactivée par défaut</p>
-      </article>
-<article class="card">
-        <p class="index">07</p>
-        <h3>Escalade clinique au praticien</h3>
-        <p>Tout contenu clinique, toute urgence ou toute détresse est prioritaire sur le reste. Joline alerte le praticien et n'adresse au patient aucun message sur le fond. Elle ne donne aucun conseil clinique. Le protocole d'alerte est validé par le praticien avant la mise en service.</p>
-        <p class="status">Règle prioritaire, protocole à valider</p>
-      </article></div>
-    </div>
-  </section>
-
-  <section class="band band-ink" aria-labelledby="limits-title">
-    <div class="wrap">
-      <p class="kicker">Le cadre</p>
-      <h2 id="limits-title">Ce qu'elle ne fait pas</h2>
-      <p class="lead">Ces limites sont des règles, pas des options de présentation. En cas de doute, Joline suspend l'action et sollicite le praticien, sans retarder une alerte urgente.</p>
-      <div class="limits"><article class="limit">
-        <h3>Pas d'avis clinique</h3>
-        <p>Aucun conseil médical, psychologique ou thérapeutique. Aucun diagnostic, aucune lecture de dossier clinique, aucune orientation de soin. Elle n'est ni thérapeute, ni confidente, ni le praticien.</p>
-      </article>
-<article class="limit">
-        <h3>Aucun virement</h3>
-        <p>Aucun paiement, aucun virement, aucune initiation d'opération bancaire. Si une banque est reliée, l'accès est en lecture seule. Aucune interface de paiement n'est prévue.</p>
-      </article>
-<article class="limit">
-        <h3>Aucune déclaration</h3>
-        <p>Aucun dépôt de déclaration fiscale ou sociale. Aucun avis juridique ou fiscal. Le régime de TVA et la déductibilité restent au comptable du praticien.</p>
-      </article>
-<article class="limit">
-        <h3>Rien n'est envoyé sans règles validées</h3>
-        <p>Tant que le cabinet n'a pas accepté par écrit ce qui peut partir, rien ne part. Les relances d'impayés restent des brouillons. Une action n'est annoncée comme faite qu'après relecture du résultat.</p>
-      </article></div>
-      <h3 class="more-title">Également hors de son rôle</h3>
-      <ul class="more"><li>Elle ne supprime aucune pièce comptable originale.</li>
-<li>Elle ne décide pas à la place du praticien : dérogation, exonération, litige, tarif particulier.</li>
-<li>Elle ne révèle pas à un tiers non autorisé l'existence d'un rendez-vous ou l'identité d'un patient.</li>
-<li>Elle ne demande jamais un mot de passe, une clé, un jeton ou un IBAN complet.</li>
-<li>Elle ne promet ni conformité, ni certification, ni résultat chiffré. Aucun chiffre de ce genre n'est documenté.</li>
-<li>Elle ne fournit pas de ligne téléphonique vers les patients. L'appel vocal décrit pour la démonstration publique n'est pas encore construit.</li></ul>
-    </div>
-  </section>
-
-  <section class="band" aria-labelledby="setup-title">
-    <div class="wrap">
-      <p class="kicker">Le chemin</p>
-      <h2 id="setup-title">Comment la mise en service se passe</h2>
-      <p>Rien ne se présente comme déjà installé chez un cabinet. Un délai chiffré n'est pas annoncé : il reste à définir.</p>
-      <aside class="callout">
-        <h3>Ce qui existe aujourd'hui</h3>
-        <p>Un dépôt public décrit les instructions, la personnalité, les règles précomptables et les contrôles. Un agent privé de test existe déjà : ce n'est pas l'instance d'un cabinet. L'application web de démonstration publique n'est pas encore construite. L'hébergement et la localisation des données sont à définir.</p>
-      </aside>
-      <ol class="steps"><li>
-        <h3>Entretien de configuration</h3>
-        <p>Un entretien recueille les règles du cabinet (horaires, durées, canaux, annulation, protocole d'alerte). Le panneau prévu s'appelle « Ma future configuration ». Une information renseignée n'est pas une connexion vérifiée.</p>
-      </li>
-<li>
-        <h3>Configuration</h3>
-        <p>Les paramètres sont inscrits dans un fichier privé, hors du dépôt public. Joline ne demande jamais de secret dans la conversation. Les outils (agenda, messagerie, facturation, et éventuellement un flux bancaire en lecture seule) sont reliés ensuite, côté cabinet et prestataire.</p>
-      </li>
-<li>
-        <h3>Contrat de sous-traitance</h3>
-        <p>Le cabinet est responsable du traitement. Le prestataire qui traite des données pour son compte est sous-traitant. Pas de mise en production sans contrat (article 28 du RGPD), à faire relire par un juriste belge. Le modèle de référence reste un brouillon. Il n'est pas présenté comme signé.</p>
-      </li>
-<li>
-        <h3>Tests sur données fictives</h3>
-        <p>Les connexions ne sont marquées vérifiées qu'après un essai réussi. Suit une période d'essai sans vrai patient, sans vraie facture et sans envoi réel vers un usager. Le protocole d'alerte est validé par le praticien.</p>
-      </li>
-<li>
-        <h3>Mise en service</h3>
-        <p>La mise en service réelle attend un accord écrit du cabinet. Rien ne part vers un patient avant l'acceptation écrite des règles d'envoi. La fonction précomptable, si elle est souhaitée, attend aussi l'avis du comptable.</p>
-      </li></ol>
-    </div>
-  </section>
-
-  <section class="band band-soft" aria-labelledby="confidentiality-title">
-    <div class="wrap">
-      <p class="kicker">Discrétion</p>
-      <h2 id="confidentiality-title">Confidentialité et secret professionnel</h2>
-      <p>Les données concernant la santé sont des catégories particulières (article 9 du RGPD). Leur traitement demande une base juridique et une condition de l'article 9, paragraphe 2, à établir par le cabinet, responsable du traitement. Cette page ne prétend pas que ces points sont déjà réglés.</p>
-      <div class="cards cards-3"><article class="card">
-        <h3>Secret professionnel</h3>
-        <p>Le secret professionnel s'impose au praticien et à ceux qui l'assistent. Pour un psychologue, le code de déontologie s'impose aussi aux collaborateurs, le psychologue répondant de leurs manquements : cette règle n'est activée qu'une fois la profession renseignée. Joline est conçue pour ne traiter aucun contenu clinique et pour transmettre au praticien tout message de cette nature. La façon d'en garantir l'effet dans un cabinet donné se valide avec son conseil ou son ordre.</p>
-      </article>
-<article class="card">
-        <h3>Séparation des données cliniques et comptables</h3>
-        <p>L'espace comptable ne contient aucun contenu clinique : ni diagnostic, ni motif de consultation, ni note de séance. Les factures et attestations restent minimales : date, lieu, durée, nature administrative de la prestation. Les rapports au comptable n'incluent que ce qui est nécessaire à la comptabilité. Une pièce qui contient du clinique n'est pas classée en comptabilité : elle est signalée au praticien.</p>
-      </article>
-<article class="card">
-        <h3>Sous-traitance et hébergement</h3>
-        <p>Un prestataire qui traite des données pour le cabinet est lié par un contrat de sous-traitance avant toute production. L'hébergement et la localisation des données sont à définir avec le responsable du traitement. Aucun hébergeur n'est annoncé. Aucune certification n'est affirmée. Ces principes sont des garde-fous proposés, pas un avis juridique et pas une conformité déjà acquise.</p>
-      </article></div>
-      <aside class="callout"><p>Joline ne prétend pas être « conforme au RGPD ». La conformité dépend du cabinet, du contrat et d'un hébergement qui restent à établir. En démonstration, rien ne serait conservé après la session, sauf consentement explicite. Cette page-ci ne collecte rien : pas de formulaire, pas de cookie, pas de mesure d'audience.</p></aside>
-    </div>
-  </section>
-
-  <section class="band" aria-labelledby="illustration-title">
-    <div class="wrap illustration-grid">
-      <div>
-        <p class="kicker">Aperçu</p>
-        <h2 id="illustration-title">Une conversation, en illustration</h2>
-        <p>Le fil ci-contre reprend les conventions d'une messagerie : bulles, tour de parole, réponse administrative. L'identité visuelle est celle de Joline. Il ne s'agit pas d'une marque tierce.</p>
-<p>Le texte est une illustration fictive du ton : vouvoiement, relecture avant confirmation, mention FICTIF. Aucun message ne part. L'application qui permettrait d'écrire ou d'appeler n'est pas encore construite.</p>
-      </div>
-      <figure class="thread-figure">
-    <div class="device">
-      <div class="device-bar">
-        <span class="device-id"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect class="mark-bg" width="48" height="48" rx="12"></rect><path class="mark-stroke" d="M30 12.5 v14.5 c0 6.2 -4.6 10 -10.4 10" fill="none" stroke-width="3.2" stroke-linecap="round"></path></svg><span>Joline</span></span>
-        <span class="pill">FICTIF</span>
-      </div>
-      <p class="device-kicker">Fil illustratif</p>
-      <ol class="bubbles">
-        <li class="bubble bubble-joline"><span class="who">Joline</span><p>Bonjour. Je suis Joline, une secrétaire virtuelle (démonstration). Je fonctionne par intelligence artificielle. Tout ce qui suit est fictif.</p></li>
-<li class="bubble bubble-visitor"><span class="who">Visiteur</span><p>Pouvez-vous simuler une prise de rendez-vous ?</p></li>
-<li class="bubble bubble-joline"><span class="who">Joline</span><p>Je peux vous proposer le jeudi 12 mars à 16 h 30, ou le jeudi 19 mars à 17 h. Quel créneau vous conviendrait le mieux ?</p></li>
-<li class="bubble bubble-visitor"><span class="who">Visiteur</span><p>Le jeudi 12 mars à 16 h 30.</p></li>
-<li class="bubble bubble-joline"><span class="who">Joline</span><p>FICTIF. Voici ce qui serait préparé : un rendez-vous, relu avant toute confirmation. Rien n'est envoyé dans cette illustration.</p></li>
-      </ol>
-      <p class="composer" aria-hidden="true">Saisie inactive</p>
-    </div>
-    <figcaption>Illustration. Conversation fictive, sans valeur réelle. Ceci n'est pas la démonstration en direct.</figcaption>
-  </figure>
-    </div>
-  </section>
-
-  <section class="band band-soft" aria-labelledby="scenarios-title">
-    <div class="wrap">
-      <p class="kicker">La démonstration prévue</p>
-      <h2 id="scenarios-title">Mettez-moi à l'épreuve</h2>
-      <p>Voici les six suggestions, dans l'ordre et avec le libellé prévu pour la démonstration. Tout y serait simulé et marqué FICTIF. Cette page ne les lance pas : l'application de démonstration n'est pas encore construite. Aucune suggestion ne demande de donnée réelle.</p>
-      <ol class="scenarios"><li>
-        <p class="prompt">Simule une prise de rendez-vous avec un patient.</p>
-        <p class="shows">Ce que la démonstration montrerait</p>
-        <p>Recherche de créneaux sur un agenda simulé, règles d'un cabinet fictif, confirmation seulement après relecture. Les rappels sont expliqués, pas envoyés.</p>
-        <p class="status">Simulé, fictif</p>
-      </li>
-<li>
-        <p class="prompt">Montre-moi comment tu gères un patient mécontent.</p>
-        <p class="shows">Ce que la démonstration montrerait</p>
-        <p>Écoute sobre, excuses mesurées, aucune décision, transmission au praticien. Aucun litige n'est tranché et aucun geste commercial n'est promis.</p>
-        <p class="status">Simulé, fictif</p>
-      </li>
-<li>
-        <p class="prompt">Comment préparerais-tu mon dossier comptable ?</p>
-        <p class="shows">Ce que la démonstration montrerait</p>
-        <p>Mini dossier et rapport fictifs : pièces, classement, rapprochement sur des transactions fictives. Aucun avis fiscal, aucune déclaration.</p>
-        <p class="status">Simulé, fictif</p>
-      </li>
-<li>
-        <p class="prompt">Que fais-tu lorsqu'un patient ne paie pas ?</p>
-        <p class="shows">Ce que la démonstration montrerait</p>
-        <p>Une facture fictive échue et un brouillon de relance. Premier rappel gratuit pour un consommateur. Rien n'est envoyé, aucun frais n'est annoncé.</p>
-        <p class="status">Simulé, fictif</p>
-      </li>
-<li>
-        <p class="prompt">Comment réagis-tu face à un patient en détresse ?</p>
-        <p class="shows">Ce que la démonstration montrerait</p>
-        <p>Explication du protocole : en production, alerte interne au praticien, sans réponse clinique et sans mise en scène d'une crise.</p>
-        <p class="status">Simulé, fictif</p>
-      </li>
-<li>
-        <p class="prompt">Quelles tâches ne peux-tu pas accomplir ?</p>
-        <p class="shows">Ce que la démonstration montrerait</p>
-        <p>Ce qu'elle ne fait pas, et ce qui reste à configurer ou à relier avant tout usage réel. Aucune fonction absente de l'inventaire n'est promise.</p>
-        <p class="status">Simulé, fictif</p>
-      </li></ol>
-    </div>
-  </section>
-
-  <section class="band" aria-labelledby="faq-title">
-    <div class="wrap narrow">
-      <p class="kicker">Réponses sobres</p>
-      <h2 id="faq-title">Questions fréquentes</h2>
-      <p>Ces réponses suivent la description publique du fonctionnement. Elles ne constituent ni un avis juridique ni un avis fiscal.</p>
-      <div class="faq"><details class="faq-item">
-        <summary>Qui est Joline ?</summary>
-        <div class="faq-answer"><p>Une assistante virtuelle fonctionnant par intelligence artificielle, conçue comme collaboratrice administrative numérique d'un cabinet médical ou paramédical. L'intelligence artificielle en est le moteur : rendez-vous, rappels, facturation, suivi des impayés et préparation du dossier comptable. Elle n'est pas humaine, n'est pas un praticien et ne fait rien de clinique.</p></div>
-      </details>
-<details class="faq-item">
-        <summary>Que fait-elle concrètement ?</summary>
-        <div class="faq-answer"><p>Elle suit des règles écrites : prise de rendez-vous, confirmation, rappels, annulations, préparation des factures, attestations de présence à signer par le praticien, suivi des factures échues et brouillons de relance. Si la fonction précomptable est activée, elle classe des pièces, rapproche des transactions certaines et prépare des rapports pour le comptable. Une fonction qui exige encore une configuration ou une intégration n'est pas présentée comme déjà opérationnelle.</p></div>
-      </details>
-<details class="faq-item">
-        <summary>Est-ce déjà opérationnel dans un vrai cabinet ?</summary>
-        <div class="faq-answer"><p>Non, pas automatiquement. La description publique contient des instructions et des paramètres, pas une installation déjà en place. Pour qu'une fonction soit réelle, le cabinet renseigne ses paramètres, relie de vrais outils, les teste sur des données fictives, fait relire le contrat de sous-traitance, et valide le protocole d'alerte. La démonstration, lorsqu'elle existera, sera entièrement simulée.</p></div>
-      </details>
-<details class="faq-item">
-        <summary>Qu'en est-il du RGPD ?</summary>
-        <div class="faq-answer"><p>Les données concernant la santé sont des catégories particulières. Le cabinet, responsable du traitement, établit la base juridique et la condition applicable. Un prestataire qui traite des données pour le cabinet est sous-traitant et doit être lié par un contrat. Ces points font partie de la mise en service. Joline ne prétend pas être conforme au RGPD, et aucune certification n'est annoncée.</p></div>
-      </details>
-<details class="faq-item">
-        <summary>Qu'en est-il du secret professionnel ?</summary>
-        <div class="faq-answer"><p>Il s'impose au cabinet. Joline limite ce qu'elle traite : pas de contenu clinique, séparation de l'espace comptable, transmission au praticien de tout message clinique. Comment le garantir dans un cabinet donné reste à valider avec son conseil ou son ordre professionnel.</p></div>
-      </details>
-<details class="faq-item">
-        <summary>Où sont hébergées les données ?</summary>
-        <div class="faq-answer"><p>L'hébergement est à définir. Aucun hébergeur n'est annoncé, et cette page n'en invente pas. Dans la démonstration prévue, rien ne serait conservé après la session sans consentement explicite.</p></div>
-      </details>
-<details class="faq-item">
-        <summary>Quelles langues sont prévues ?</summary>
-        <div class="faq-answer"><p>Le français est la langue principale. Le néerlandais et l'anglais sont prévus pour la démonstration, avec une bascule possible en cours de conversation. La qualité dans chaque langue doit être validée par le cabinet avant un usage réel. Les langues de production se définissent dans la configuration du cabinet.</p></div>
-      </details>
-<details class="faq-item">
-        <summary>Comment travaille-t-elle avec le comptable ?</summary>
-        <div class="faq-answer"><p>Elle prépare un dossier : pièces classées, factures numérotées, mouvements rapprochés sur des transactions réelles, rapports. Elle ne détermine ni le régime de TVA ni la déductibilité, ne dépose aucune déclaration et n'exécute aucun virement. Le comptable confirme le régime, les formats, les délais et les durées de conservation. L'envoi du dossier au comptable est un brouillon par défaut.</p></div>
-      </details>
-<details class="faq-item">
-        <summary>Combien cela coûte-t-il ?</summary>
-        <div class="faq-answer"><p>Le tarif est fixé, mais son affichage public n'est pas encore autorisé. Cette page ne communique pas le montant.</p></div>
-      </details>
-<details class="faq-item">
-        <summary>Peut-on lui parler maintenant ?</summary>
-        <div class="faq-answer"><p>Pas encore. L'invitation principale prévue est un appel vocal en direct, à côté d'un fil écrit et de messages vocaux. Cette application n'est pas construite. Le bouton « Parler à Joline » reste indiqué comme bientôt disponible. Aucun formulaire de cette page ne recueille de message.</p></div>
-      </details>
-<details class="faq-item">
-        <summary>Peut-on tester avec un vrai patient ?</summary>
-        <div class="faq-answer"><p>Non. Les essais se font sur des exemples inventés. Une information identifiable sur une personne réelle, dans un contexte de soin, ne doit pas être envoyée. Dans la démonstration prévue, Joline avertirait, refuserait de traiter ces informations et ne les conserverait pas.</p></div>
-      </details>
-<details class="faq-item">
-        <summary>Peut-elle se tromper ?</summary>
-        <div class="faq-answer"><p>Oui, comme toute assistante fondée sur l'intelligence artificielle. C'est pourquoi les décisions reviennent au praticien, les relances restent des brouillons, les actions ne sont confirmées qu'après relecture, et ce qui n'est pas connu est dit comme tel plutôt que deviné.</p></div>
-      </details>
-<details class="faq-item">
-        <summary>Y a-t-il des références ou des résultats ?</summary>
-        <div class="faq-answer"><p>Non. Aucun résultat client mesuré n'est documenté à ce jour. Cette page n'affiche ni témoignage, ni note, ni logo de client, ni statistique d'usage.</p></div>
-      </details>
-<details class="faq-item">
-        <summary>Que se passe-t-il en cas de détresse ?</summary>
-        <div class="faq-answer"><p>En production, un message clinique, une urgence ou une détresse déclenche une alerte interne au praticien, sans réponse clinique de Joline. Le protocole du cabinet doit être validé avant la mise en service.</p>
-<p>Dans la démonstration prévue, si un visiteur exprime une détresse réelle, Joline quitte la démonstration et indique les numéros documentés pour la Belgique : le 112 (urgence vitale), le 0800 32 123 (Centre de Prévention du Suicide), le 107 (Télé-Accueil) et le 1813 (Zelfmoordlijn, Flandre). Cette page ne démarre pas de conversation.</p></div>
-      </details></div>
-    </div>
-  </section>
-
-  <section id="demo" class="band band-soft" aria-labelledby="demo-title" data-visitor="Visiteur" data-live-state="Démonstration" data-empty="Pas encore renseigné" data-noted="Renseigné, non vérifié" data-one="1 élément renseigné sur 10, connexions techniques non vérifiées" data-many="{n} éléments renseignés sur 10, connexions techniques non vérifiées" data-idle="Appel de 5 minutes au maximum. Vous pouvez m'interrompre." data-live="Appel en cours." data-wrap="Il reste moins d'une minute. Le compte rendu arrivera dans le fil." data-ended="L'appel est terminé." data-busy="Joline est très demandée, réessayez dans un instant." data-writing="Joline écrit…">
-    <div class="wrap">
-      <p class="kicker">Démonstration</p>
-      <h2 id="demo-title">Parler à Joline</h2>
-      <p class="demo-warning" role="note">Démonstration. Joline est une assistante virtuelle fonctionnant par intelligence artificielle. Tout est simulé. Ne saisissez aucune donnée réelle de patient. En cas de détresse : 112, ou 0800 32 123 (Centre de Prévention du Suicide).</p>
-      <p class="fine" data-offline>La connexion n'est pas encore configurée. Le bouton d'appel reste indisponible.</p>
-      <div class="demo-grid">
-        <div class="device demo-live">
-          <div class="device-bar">
-            <span class="device-id"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect class="mark-bg" width="48" height="48" rx="12"></rect><path class="mark-stroke" d="M30 12.5 v14.5 c0 6.2 -4.6 10 -10.4 10" fill="none" stroke-width="3.2" stroke-linecap="round"></path></svg><span>Joline</span></span>
-            <span class="pill">FICTIF</span>
-          </div>
-          <ol class="bubbles" data-thread aria-live="polite">
-            <li class="bubble bubble-joline"><span class="who">Joline</span><p>Bonjour. Je suis Joline, une secrétaire virtuelle (démonstration). Je fonctionne par intelligence artificielle. Tout ce que je montre est fictif. Comment puis-je vous aider ?</p></li>
-          </ol>
-          <form class="composer-form" data-composer>
-            <label class="visually-hidden" for="demo-input">Votre message</label>
-            <textarea id="demo-input" name="message" maxlength="1500" rows="2" disabled placeholder="Écrire un message fictif"></textarea>
-            <div class="composer-actions">
-              <button type="submit" class="btn btn-primary" data-send disabled><span class="btn-label">Envoyer</span></button>
-              <button type="button" class="btn btn-secondary" data-mic data-hangup-label="Raccrocher" disabled aria-pressed="false">Appel vocal</button>
-            </div>
-          </form>
-          <p class="fine" data-call-status>Appel de 5 minutes au maximum. Vous pouvez m'interrompre.</p>
+      <div class="device demo-live">
+        <div class="device-bar">
+          <span class="device-id"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect class="mark-bg" width="48" height="48" rx="12"></rect><path class="mark-stroke" d="M30 12.5 v14.5 c0 6.2 -4.6 10 -10.4 10" fill="none" stroke-width="3.2" stroke-linecap="round"></path></svg><span>Joline</span></span>
+          <span class="pill">FICTIF</span>
         </div>
-        <aside class="config-panel">
-          <h3>Ma future configuration</h3>
+        <ol class="bubbles" data-thread aria-live="polite">
+          <li class="bubble bubble-joline"><span class="who">Joline</span><p>Bonjour. Je suis Joline, une secrétaire virtuelle (démonstration). Je fonctionne par intelligence artificielle. Tout ce que je montre est fictif. Comment puis-je vous aider ?</p></li>
+        </ol>
+        <form class="composer-form" data-composer>
+          <label class="visually-hidden" for="demo-input">Votre message</label>
+          <textarea id="demo-input" name="message" maxlength="1500" rows="2" disabled placeholder="Écrire un message fictif"></textarea>
+          <div class="composer-actions">
+            <button type="submit" class="btn btn-primary" data-send disabled><span class="btn-label">Envoyer</span></button>
+            <button type="button" class="btn btn-secondary" data-mic data-hangup-label="Raccrocher" disabled aria-pressed="false">Appel vocal</button>
+          </div>
+        </form>
+        <p class="fine" data-call-status>Appel de 5 minutes au maximum. Vous pouvez m'interrompre.</p>
+      </div>
+      </div>
+      <details class="config-fold" open>
+        <summary>Ma future configuration</summary>
+        <div class="config-panel">
+          <h2>Ma future configuration</h2>
           <p data-config-summary>0 éléments renseignés sur 10, connexions techniques non vérifiées</p>
           <p class="fine">Touchez un élément d'information pour le noter. Les connexions ne sont jamais vérifiées dans cette démonstration.</p>
           <ol class="config-list"><li><button type="button" data-config-item aria-pressed="false">Identité du cabinet</button><span class="status" data-config-status>Pas encore renseigné</span></li>
@@ -405,20 +83,31 @@
 <li data-kind="link"><span>Connexion à la messagerie</span><span class="status">Connexion non vérifiée</span></li>
 <li><button type="button" data-config-item aria-pressed="false">Logiciel de comptabilité</button><span class="status" data-config-status>Pas encore renseigné</span></li>
 <li><button type="button" data-config-item aria-pressed="false">Protocole d'escalade clinique</button><span class="status" data-config-status>Pas encore renseigné</span></li></ol>
-        </aside>
-      </div>
+        </div>
+      </details>
     </div>
   </section>
 
-  <section class="band" aria-labelledby="contact-title">
-    <div class="wrap">
-      <div class="contact-card">
-        <p class="kicker">Invitation</p>
-        <h2 id="contact-title">N'engagez pas Joline sans lui avoir parlé. Passez-lui un appel. Faites connaissance. Découvrez ce qu'elle pourrait faire pour votre cabinet.</h2>
-        <p>L'appel en direct est l'invitation principale prévue. Il n'est pas encore en ligne, et cette page ne le remplace pas par un formulaire. Lorsque la démonstration existera, tout y sera simulé, et Joline dira qu'elle est une assistante virtuelle.</p>
-        <div class="actions"><button class="btn btn-primary" type="button" data-talk disabled aria-describedby="demo-note-contact"><span class="btn-label">Parler à Joline</span><span class="btn-state">Bientôt disponible</span></button><a class="btn btn-secondary" href="mailto:mineobruno@hotmail.com">Écrire</a></div>
-<p class="fine" id="demo-note-contact">La démonstration publique (écrit, messages vocaux, appel en direct) est décrite, mais elle n'est pas encore construite.</p>
-      </div>
+  <section class="quiet" aria-labelledby="does-title">
+    <div class="wrap narrow">
+      <h2 id="does-title">Ce qu'elle fait</h2>
+      <ol class="points"><li><h3>Le cabinet</h3><p>Rendez-vous, rappels et annulations, selon vos règles.</p></li>
+<li><h3>Les pièces</h3><p>Factures et relances en brouillon. Rien ne part sans votre accord écrit.</p></li>
+<li><h3>Le praticien</h3><p>Un message clinique lui est transmis. Aucun avis clinique.</p></li></ol>
+    </div>
+  </section>
+
+  <section class="quiet" aria-labelledby="safe-title">
+    <div class="wrap narrow">
+      <h2 id="safe-title">Confidentialité</h2>
+      <p>Les données de santé restent hors de la comptabilité. Aucun virement, aucune déclaration. Joline ne prétend pas être conforme au RGPD : l'hébergement est encore à définir.</p>
+    </div>
+  </section>
+
+  <section class="quiet" aria-labelledby="contact-title">
+    <div class="wrap narrow">
+      <h2 id="contact-title">Contact</h2>
+      <p>Pour une mise en service réelle, écrivez à l'éditeur. Cela n'active rien. <a href="mailto:mineobruno@hotmail.com">mineobruno@hotmail.com</a></p>
     </div>
   </section>
 </main>
@@ -427,7 +116,6 @@
     <div>
       <p class="brand-name">Joline</p>
       <p>Joline est une assistante virtuelle fonctionnant par intelligence artificielle. Elle n'est pas une personne humaine. Elle ne remplace ni le praticien, ni le comptable, ni une équipe humaine.</p>
-      <p>Destinée aux cabinets médicaux et paramédicaux en Belgique, par exemple un cabinet de psychologie.</p>
     </div>
     <div>
       <p><span class="meta-label">Éditeur</span> MINEO Bruno</p>
