@@ -20,9 +20,10 @@
 <meta property="og:description" content="Joline is een digitale administratieve medewerkster voor praktijken in België. Virtuele secretaresse en beheerder van de voorboekhouding, met artificiële intelligentie als motor.">
 <meta property="og:url" content="./">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" crossorigin href="../assets/styles-BExlH-JW.css">
+  <script type="module" crossorigin src="../assets/chat-C1tOfsK8.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/styles-Bpwqi_4a.css">
 </head>
-<body>
+<body data-lang="nl" data-worker-url="https://joline-demo.jolinedemo.workers.dev">
 <a class="skip" href="#content">Naar de inhoud</a>
 <header class="site-header">
   <div class="wrap header-inner">
@@ -54,7 +55,7 @@
     </div>
   </div>
 </header>
-<p class="status-bar">Voorstellingspagina. Het rechtstreekse gesprek en het spraakgesprek zijn nog niet beschikbaar.</p>
+<p class="status-bar">Demonstratie op deze pagina: geschreven gesprek en spraakoproep. Alles is gesimuleerd.</p>
 <main id="content">
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
@@ -63,7 +64,7 @@
         <h1 id="hero-title">U zorgt voor uw patiënten. Joline zorgt voor uw praktijk.</h1>
         <p class="lead">Digitale administratieve medewerkster, met artificiële intelligentie als motor. Virtuele secretaresse en beheerder van de voorboekhouding.</p>
         <p class="meet">Uw toekomstige secretaresse wacht op u. Maak kennis.</p>
-        <div class="actions"><button class="btn btn-primary" type="button" disabled aria-describedby="demo-note-hero"><span class="btn-label">Met Joline spreken</span><span class="btn-state">Binnenkort beschikbaar</span></button><a class="btn btn-secondary" href="mailto:mineobruno@hotmail.com">Schrijven</a></div>
+        <div class="actions"><button class="btn btn-primary" type="button" data-talk disabled aria-describedby="demo-note-hero"><span class="btn-label">Met Joline spreken</span><span class="btn-state">Binnenkort beschikbaar</span></button><a class="btn btn-secondary" href="mailto:mineobruno@hotmail.com">Schrijven</a></div>
 <p class="fine" id="demo-note-hero">De openbare demonstratie (geschreven berichten, spraakberichten, rechtstreeks spraakgesprek) is beschreven, maar nog niet gebouwd.</p>
         <ul class="assurances">
           <li>Geen klinisch advies</li>
@@ -365,13 +366,57 @@
     </div>
   </section>
 
+  <section id="demo" class="band band-soft" aria-labelledby="demo-title" data-visitor="Bezoeker" data-live-state="Demonstratie" data-empty="Nog niet ingevuld" data-noted="Ingevuld, niet geverifieerd" data-one="1 element ingevuld van 10, technische koppelingen niet geverifieerd" data-many="{n} elementen ingevuld van 10, technische koppelingen niet geverifieerd" data-idle="De oproep duurt ten hoogste 5 minuten. U kunt mij onderbreken." data-live="Oproep bezig." data-wrap="Er blijft minder dan een minuut. Het verslag verschijnt in het gesprek." data-ended="De oproep is afgelopen." data-busy="Joline is erg gevraagd, probeert u het over een ogenblik opnieuw." data-writing="Joline schrijft…">
+    <div class="wrap">
+      <p class="kicker">Demonstratie</p>
+      <h2 id="demo-title">Met Joline spreken</h2>
+      <p class="demo-warning" role="note">Demonstratie. Joline is een virtuele assistent die werkt met artificiële intelligentie. Alles is gesimuleerd. Gelieve geen echt gegeven van een patiënt in te vullen. Bij nood: 112, of 0800 32 123 (Centre de Prévention du Suicide).</p>
+      <p class="fine" data-offline>De verbinding is nog niet geconfigureerd. De oproepknop blijft onbeschikbaar.</p>
+      <div class="demo-grid">
+        <div class="device demo-live">
+          <div class="device-bar">
+            <span class="device-id"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect class="mark-bg" width="48" height="48" rx="12"></rect><path class="mark-stroke" d="M30 12.5 v14.5 c0 6.2 -4.6 10 -10.4 10" fill="none" stroke-width="3.2" stroke-linecap="round"></path></svg><span>Joline</span></span>
+            <span class="pill">FICTIEF</span>
+          </div>
+          <ol class="bubbles" data-thread aria-live="polite">
+            <li class="bubble bubble-joline"><span class="who">Joline</span><p>Goedendag. Ik ben Joline, een virtuele secretaresse (demonstratie). Ik werk met artificiële intelligentie. Alles wat ik toon is fictief. Hoe kan ik u helpen?</p></li>
+          </ol>
+          <form class="composer-form" data-composer>
+            <label class="visually-hidden" for="demo-input">Uw bericht</label>
+            <textarea id="demo-input" name="message" maxlength="1500" rows="2" disabled placeholder="Schrijf een fictief bericht"></textarea>
+            <div class="composer-actions">
+              <button type="submit" class="btn btn-primary" data-send disabled><span class="btn-label">Verzenden</span></button>
+              <button type="button" class="btn btn-secondary" data-mic data-hangup-label="Ophangen" disabled aria-pressed="false">Spraakoproep</button>
+            </div>
+          </form>
+          <p class="fine" data-call-status>De oproep duurt ten hoogste 5 minuten. U kunt mij onderbreken.</p>
+        </div>
+        <aside class="config-panel">
+          <h3>Mijn toekomstige configuratie</h3>
+          <p data-config-summary>0 elementen ingevuld van 10, technische koppelingen niet geverifieerd</p>
+          <p class="fine">Duid een informatie-element aan om het te noteren. Koppelingen worden in deze demonstratie nooit geverifieerd.</p>
+          <ol class="config-list"><li><button type="button" data-config-item aria-pressed="false">Identiteit van de praktijk</button><span class="status" data-config-status>Nog niet ingevuld</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Consultatie-uren</button><span class="status" data-config-status>Nog niet ingevuld</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Duur van de consultaties</button><span class="status" data-config-status>Nog niet ingevuld</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Tarieven</button><span class="status" data-config-status>Nog niet ingevuld</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Annuleringsbeleid</button><span class="status" data-config-status>Nog niet ingevuld</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Communicatieregels</button><span class="status" data-config-status>Nog niet ingevuld</span></li>
+<li data-kind="link"><span>Koppeling met de agenda</span><span class="status">Koppeling niet geverifieerd</span></li>
+<li data-kind="link"><span>Koppeling met de berichtendienst</span><span class="status">Koppeling niet geverifieerd</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Boekhoudsoftware</button><span class="status" data-config-status>Nog niet ingevuld</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Protocol voor klinische melding</button><span class="status" data-config-status>Nog niet ingevuld</span></li></ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
   <section class="band" aria-labelledby="contact-title">
     <div class="wrap">
       <div class="contact-card">
         <p class="kicker">Uitnodiging</p>
         <h2 id="contact-title">Neem Joline niet in dienst zonder met haar gesproken te hebben. Bel haar. Maak kennis. Ontdek wat zij voor uw praktijk zou kunnen doen.</h2>
         <p>Het rechtstreekse gesprek is de voorziene hoofduitnodiging. Het staat nog niet online, en deze pagina vervangt het niet door een formulier. Wanneer de demonstratie bestaat, zal alles er gesimuleerd zijn, en zal Joline zeggen dat zij een virtuele assistent is.</p>
-        <div class="actions"><button class="btn btn-primary" type="button" disabled aria-describedby="demo-note-contact"><span class="btn-label">Met Joline spreken</span><span class="btn-state">Binnenkort beschikbaar</span></button><a class="btn btn-secondary" href="mailto:mineobruno@hotmail.com">Schrijven</a></div>
+        <div class="actions"><button class="btn btn-primary" type="button" data-talk disabled aria-describedby="demo-note-contact"><span class="btn-label">Met Joline spreken</span><span class="btn-state">Binnenkort beschikbaar</span></button><a class="btn btn-secondary" href="mailto:mineobruno@hotmail.com">Schrijven</a></div>
 <p class="fine" id="demo-note-contact">De openbare demonstratie (geschreven berichten, spraakberichten, rechtstreeks spraakgesprek) is beschreven, maar nog niet gebouwd.</p>
       </div>
     </div>

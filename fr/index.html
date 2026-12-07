@@ -20,9 +20,10 @@
 <meta property="og:description" content="Joline est une collaboratrice administrative numérique pour les cabinets en Belgique. Secrétaire virtuelle et gestionnaire précomptable, l'intelligence artificielle en est le moteur.">
 <meta property="og:url" content="./">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" crossorigin href="../assets/styles-BExlH-JW.css">
+  <script type="module" crossorigin src="../assets/chat-C1tOfsK8.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/styles-Bpwqi_4a.css">
 </head>
-<body>
+<body data-lang="fr" data-worker-url="https://joline-demo.jolinedemo.workers.dev">
 <a class="skip" href="#content">Aller au contenu</a>
 <header class="site-header">
   <div class="wrap header-inner">
@@ -54,7 +55,7 @@
     </div>
   </div>
 </header>
-<p class="status-bar">Page de présentation. La conversation en direct et l'appel vocal ne sont pas encore disponibles.</p>
+<p class="status-bar">Démonstration sur cette page : conversation écrite et appel vocal. Tout est simulé.</p>
 <main id="content">
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
@@ -63,7 +64,7 @@
         <h1 id="hero-title">Vous prenez soin de vos patients. Joline prend soin de votre cabinet.</h1>
         <p class="lead">Collaboratrice administrative numérique, dont l'IA est le moteur. Secrétaire virtuelle et gestionnaire précomptable.</p>
         <p class="meet">Votre future secrétaire vous attend. Faites connaissance.</p>
-        <div class="actions"><button class="btn btn-primary" type="button" disabled aria-describedby="demo-note-hero"><span class="btn-label">Parler à Joline</span><span class="btn-state">Bientôt disponible</span></button><a class="btn btn-secondary" href="mailto:mineobruno@hotmail.com">Écrire</a></div>
+        <div class="actions"><button class="btn btn-primary" type="button" data-talk disabled aria-describedby="demo-note-hero"><span class="btn-label">Parler à Joline</span><span class="btn-state">Bientôt disponible</span></button><a class="btn btn-secondary" href="mailto:mineobruno@hotmail.com">Écrire</a></div>
 <p class="fine" id="demo-note-hero">La démonstration publique (écrit, messages vocaux, appel en direct) est décrite, mais elle n'est pas encore construite.</p>
         <ul class="assurances">
           <li>Aucun avis clinique</li>
@@ -365,13 +366,57 @@
     </div>
   </section>
 
+  <section id="demo" class="band band-soft" aria-labelledby="demo-title" data-visitor="Visiteur" data-live-state="Démonstration" data-empty="Pas encore renseigné" data-noted="Renseigné, non vérifié" data-one="1 élément renseigné sur 10, connexions techniques non vérifiées" data-many="{n} éléments renseignés sur 10, connexions techniques non vérifiées" data-idle="Appel de 5 minutes au maximum. Vous pouvez m'interrompre." data-live="Appel en cours." data-wrap="Il reste moins d'une minute. Le compte rendu arrivera dans le fil." data-ended="L'appel est terminé." data-busy="Joline est très demandée, réessayez dans un instant." data-writing="Joline écrit…">
+    <div class="wrap">
+      <p class="kicker">Démonstration</p>
+      <h2 id="demo-title">Parler à Joline</h2>
+      <p class="demo-warning" role="note">Démonstration. Joline est une assistante virtuelle fonctionnant par intelligence artificielle. Tout est simulé. Ne saisissez aucune donnée réelle de patient. En cas de détresse : 112, ou 0800 32 123 (Centre de Prévention du Suicide).</p>
+      <p class="fine" data-offline>La connexion n'est pas encore configurée. Le bouton d'appel reste indisponible.</p>
+      <div class="demo-grid">
+        <div class="device demo-live">
+          <div class="device-bar">
+            <span class="device-id"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect class="mark-bg" width="48" height="48" rx="12"></rect><path class="mark-stroke" d="M30 12.5 v14.5 c0 6.2 -4.6 10 -10.4 10" fill="none" stroke-width="3.2" stroke-linecap="round"></path></svg><span>Joline</span></span>
+            <span class="pill">FICTIF</span>
+          </div>
+          <ol class="bubbles" data-thread aria-live="polite">
+            <li class="bubble bubble-joline"><span class="who">Joline</span><p>Bonjour. Je suis Joline, une secrétaire virtuelle (démonstration). Je fonctionne par intelligence artificielle. Tout ce que je montre est fictif. Comment puis-je vous aider ?</p></li>
+          </ol>
+          <form class="composer-form" data-composer>
+            <label class="visually-hidden" for="demo-input">Votre message</label>
+            <textarea id="demo-input" name="message" maxlength="1500" rows="2" disabled placeholder="Écrire un message fictif"></textarea>
+            <div class="composer-actions">
+              <button type="submit" class="btn btn-primary" data-send disabled><span class="btn-label">Envoyer</span></button>
+              <button type="button" class="btn btn-secondary" data-mic data-hangup-label="Raccrocher" disabled aria-pressed="false">Appel vocal</button>
+            </div>
+          </form>
+          <p class="fine" data-call-status>Appel de 5 minutes au maximum. Vous pouvez m'interrompre.</p>
+        </div>
+        <aside class="config-panel">
+          <h3>Ma future configuration</h3>
+          <p data-config-summary>0 éléments renseignés sur 10, connexions techniques non vérifiées</p>
+          <p class="fine">Touchez un élément d'information pour le noter. Les connexions ne sont jamais vérifiées dans cette démonstration.</p>
+          <ol class="config-list"><li><button type="button" data-config-item aria-pressed="false">Identité du cabinet</button><span class="status" data-config-status>Pas encore renseigné</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Horaires de consultation</button><span class="status" data-config-status>Pas encore renseigné</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Durée des consultations</button><span class="status" data-config-status>Pas encore renseigné</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Tarification</button><span class="status" data-config-status>Pas encore renseigné</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Politique d'annulation</button><span class="status" data-config-status>Pas encore renseigné</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Règles de communication</button><span class="status" data-config-status>Pas encore renseigné</span></li>
+<li data-kind="link"><span>Connexion à l'agenda</span><span class="status">Connexion non vérifiée</span></li>
+<li data-kind="link"><span>Connexion à la messagerie</span><span class="status">Connexion non vérifiée</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Logiciel de comptabilité</button><span class="status" data-config-status>Pas encore renseigné</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Protocole d'escalade clinique</button><span class="status" data-config-status>Pas encore renseigné</span></li></ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
   <section class="band" aria-labelledby="contact-title">
     <div class="wrap">
       <div class="contact-card">
         <p class="kicker">Invitation</p>
         <h2 id="contact-title">N'engagez pas Joline sans lui avoir parlé. Passez-lui un appel. Faites connaissance. Découvrez ce qu'elle pourrait faire pour votre cabinet.</h2>
         <p>L'appel en direct est l'invitation principale prévue. Il n'est pas encore en ligne, et cette page ne le remplace pas par un formulaire. Lorsque la démonstration existera, tout y sera simulé, et Joline dira qu'elle est une assistante virtuelle.</p>
-        <div class="actions"><button class="btn btn-primary" type="button" disabled aria-describedby="demo-note-contact"><span class="btn-label">Parler à Joline</span><span class="btn-state">Bientôt disponible</span></button><a class="btn btn-secondary" href="mailto:mineobruno@hotmail.com">Écrire</a></div>
+        <div class="actions"><button class="btn btn-primary" type="button" data-talk disabled aria-describedby="demo-note-contact"><span class="btn-label">Parler à Joline</span><span class="btn-state">Bientôt disponible</span></button><a class="btn btn-secondary" href="mailto:mineobruno@hotmail.com">Écrire</a></div>
 <p class="fine" id="demo-note-contact">La démonstration publique (écrit, messages vocaux, appel en direct) est décrite, mais elle n'est pas encore construite.</p>
       </div>
     </div>

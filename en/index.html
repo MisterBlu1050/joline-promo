@@ -20,9 +20,10 @@
 <meta property="og:description" content="Joline is a digital administrative colleague for practices in Belgium. A virtual secretary and preparatory accounting manager, with artificial intelligence as the engine.">
 <meta property="og:url" content="./">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" crossorigin href="../assets/styles-BExlH-JW.css">
+  <script type="module" crossorigin src="../assets/chat-C1tOfsK8.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/styles-Bpwqi_4a.css">
 </head>
-<body>
+<body data-lang="en" data-worker-url="https://joline-demo.jolinedemo.workers.dev">
 <a class="skip" href="#content">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-inner">
@@ -54,7 +55,7 @@
     </div>
   </div>
 </header>
-<p class="status-bar">Presentation page. The live conversation and the voice call are not yet available.</p>
+<p class="status-bar">Demonstration on this page: written chat and voice call. Everything is simulated.</p>
 <main id="content">
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
@@ -63,7 +64,7 @@
         <h1 id="hero-title">You take care of your patients. Joline takes care of your practice.</h1>
         <p class="lead">A digital administrative colleague, with artificial intelligence as the engine. Virtual secretary and preparatory accounting manager.</p>
         <p class="meet">Your future secretary is waiting for you. Come and meet her.</p>
-        <div class="actions"><button class="btn btn-primary" type="button" disabled aria-describedby="demo-note-hero"><span class="btn-label">Talk to Joline</span><span class="btn-state">Coming soon</span></button><a class="btn btn-secondary" href="mailto:mineobruno@hotmail.com">Write</a></div>
+        <div class="actions"><button class="btn btn-primary" type="button" data-talk disabled aria-describedby="demo-note-hero"><span class="btn-label">Talk to Joline</span><span class="btn-state">Coming soon</span></button><a class="btn btn-secondary" href="mailto:mineobruno@hotmail.com">Write</a></div>
 <p class="fine" id="demo-note-hero">The public demonstration (written chat, voice messages, live voice call) is specified, but it has not been built yet.</p>
         <ul class="assurances">
           <li>No clinical advice</li>
@@ -365,13 +366,57 @@
     </div>
   </section>
 
+  <section id="demo" class="band band-soft" aria-labelledby="demo-title" data-visitor="Visitor" data-live-state="Demonstration" data-empty="Not recorded yet" data-noted="Recorded, not verified" data-one="1 item recorded out of 10, technical connections not verified" data-many="{n} items recorded out of 10, technical connections not verified" data-idle="The call lasts 5 minutes at most. You can interrupt me." data-live="Call in progress." data-wrap="Less than a minute remains. The summary will appear in the thread." data-ended="The call has ended." data-busy="Joline is in high demand, please try again in a moment." data-writing="Joline is writing…">
+    <div class="wrap">
+      <p class="kicker">Demonstration</p>
+      <h2 id="demo-title">Talk to Joline</h2>
+      <p class="demo-warning" role="note">Demonstration. Joline is a virtual assistant that runs on artificial intelligence. Everything is simulated. Do not enter any real patient data. In distress: 112, or 0800 32 123 (Centre de Prévention du Suicide).</p>
+      <p class="fine" data-offline>The connection is not configured yet. The call button stays unavailable.</p>
+      <div class="demo-grid">
+        <div class="device demo-live">
+          <div class="device-bar">
+            <span class="device-id"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect class="mark-bg" width="48" height="48" rx="12"></rect><path class="mark-stroke" d="M30 12.5 v14.5 c0 6.2 -4.6 10 -10.4 10" fill="none" stroke-width="3.2" stroke-linecap="round"></path></svg><span>Joline</span></span>
+            <span class="pill">FICTIONAL</span>
+          </div>
+          <ol class="bubbles" data-thread aria-live="polite">
+            <li class="bubble bubble-joline"><span class="who">Joline</span><p>Hello. I am Joline, a virtual secretary (demonstration). I run on artificial intelligence. Everything I show is fictional. How may I help you?</p></li>
+          </ol>
+          <form class="composer-form" data-composer>
+            <label class="visually-hidden" for="demo-input">Your message</label>
+            <textarea id="demo-input" name="message" maxlength="1500" rows="2" disabled placeholder="Write a fictional message"></textarea>
+            <div class="composer-actions">
+              <button type="submit" class="btn btn-primary" data-send disabled><span class="btn-label">Send</span></button>
+              <button type="button" class="btn btn-secondary" data-mic data-hangup-label="Hang up" disabled aria-pressed="false">Voice call</button>
+            </div>
+          </form>
+          <p class="fine" data-call-status>The call lasts 5 minutes at most. You can interrupt me.</p>
+        </div>
+        <aside class="config-panel">
+          <h3>My future configuration</h3>
+          <p data-config-summary>0 items recorded out of 10, technical connections not verified</p>
+          <p class="fine">Select an information item to record it. Connections are never verified in this demonstration.</p>
+          <ol class="config-list"><li><button type="button" data-config-item aria-pressed="false">Practice identity</button><span class="status" data-config-status>Not recorded yet</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Consultation hours</button><span class="status" data-config-status>Not recorded yet</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Consultation length</button><span class="status" data-config-status>Not recorded yet</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Fees</button><span class="status" data-config-status>Not recorded yet</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Cancellation policy</button><span class="status" data-config-status>Not recorded yet</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Communication rules</button><span class="status" data-config-status>Not recorded yet</span></li>
+<li data-kind="link"><span>Calendar connection</span><span class="status">Connection not verified</span></li>
+<li data-kind="link"><span>Messaging connection</span><span class="status">Connection not verified</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Accounting software</button><span class="status" data-config-status>Not recorded yet</span></li>
+<li><button type="button" data-config-item aria-pressed="false">Clinical escalation protocol</button><span class="status" data-config-status>Not recorded yet</span></li></ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
   <section class="band" aria-labelledby="contact-title">
     <div class="wrap">
       <div class="contact-card">
         <p class="kicker">Invitation</p>
         <h2 id="contact-title">Do not hire Joline without having spoken to her. Give her a call. Come and meet her. Discover what she could do for your practice.</h2>
         <p>The live call is the main invitation that is planned. It is not online yet, and this page does not replace it with a form. When the demonstration exists, everything in it will be simulated, and Joline will say that she is a virtual assistant.</p>
-        <div class="actions"><button class="btn btn-primary" type="button" disabled aria-describedby="demo-note-contact"><span class="btn-label">Talk to Joline</span><span class="btn-state">Coming soon</span></button><a class="btn btn-secondary" href="mailto:mineobruno@hotmail.com">Write</a></div>
+        <div class="actions"><button class="btn btn-primary" type="button" data-talk disabled aria-describedby="demo-note-contact"><span class="btn-label">Talk to Joline</span><span class="btn-state">Coming soon</span></button><a class="btn btn-secondary" href="mailto:mineobruno@hotmail.com">Write</a></div>
 <p class="fine" id="demo-note-contact">The public demonstration (written chat, voice messages, live voice call) is specified, but it has not been built yet.</p>
       </div>
     </div>
